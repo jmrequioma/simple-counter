@@ -2,7 +2,7 @@
 
 I built this simple counter app to get hands-on experience with React.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/jmrequioma/simple-counter/tree/main/default)
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/jmrequioma/simple-counter)
 
 ## Features
 
